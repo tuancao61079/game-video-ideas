@@ -8,6 +8,24 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 ## Chưa thấy ai làm
 
+### Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
+- Like: 285
+- Comment gốc: "Now add Tenet time logic: A ball that enters a reversing portal comes out as a reversed ball."
+- Nên làm: Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [Tenet-inspired time inversion | Eyewinder Devlog](https://www.youtube.com/watch?v=neZOxfxJ1ZU), 37,212 view
+- Dưới video: [I made a time travel game with consistent timelines. Nothing is scripted.](https://www.youtube.com/watch?v=iVI7DV9NW_8) của PacoVideoLectures, 704,247 view, đăng 2026-12-02
+- Kênh nhỏ: 7K đăng ký, view gấp 94 lần
+
+### Thử làm vòng bo bão hẹn giờ reset mỗi khi có quân cờ bị bắt
+- Like: 125
+- Comment gốc: "What if the storm is on a timer that resets every time a piece gets captured"
+- Nên làm: Thử làm vòng bo bão hẹn giờ reset mỗi khi có quân cờ bị bắt
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [FORTNITE CHESS](https://www.youtube.com/watch?v=ESoPiaCCPZk), 14,183,842 view
+- Dưới video: [Making people fight in our chess game #indiegame #gaming #gamedevblog #chessgame](https://www.youtube.com/watch?v=0crrOXyzSps) của Chess Arena Prologue, 756,619 view, đăng 2026-11-28
+- Kênh nhỏ: 3K đăng ký, view gấp 238 lần
+
 ### Mô phỏng Hello Neighbor nhưng mỗi lần chết game lại càng trở nên quái đản hơn
 - Like: 1,912
 - Comment gốc: "Hello neighbor But If I Die, The Game Gets More Freakier..."
@@ -56,14 +74,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Video gần giống: [Bear Maze — Tilt. Roll. Sink Every Ball. (Official Trailer)](https://www.youtube.com/watch?v=5sBibYd6mXs), 18 view
 - Dưới video: [Grow & Divide in this Patience Balls level #indiegame #gaming #game](https://www.youtube.com/watch?v=4FE43LXiE7g) của Rikzu Games, 1,050,720 view, đăng 2026-12-10
 
-### Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
-- Like: 285
-- Comment gốc: "Now add Tenet time logic: A ball that enters a reversing portal comes out as a reversed ball."
-- Nên làm: Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [Tenet-inspired time inversion | Eyewinder Devlog](https://www.youtube.com/watch?v=neZOxfxJ1ZU), 37,212 view
-- Dưới video: [I made a time travel game with consistent timelines. Nothing is scripted.](https://www.youtube.com/watch?v=iVI7DV9NW_8) của PacoVideoLectures, 704,247 view, đăng 2026-12-02
-
 ### Tạo boss chuột bất tử có tên "đồng hồ báo thức bị lãng quên" trong game mô phỏng
 - Like: 128
 - Comment gốc: "I really hope there's gonna be a undead rat boss called "forgotten alarm clock""
@@ -71,14 +81,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: [Dark Souls 2 Royal Rat Authority Boss TRICKS & TIPS For Easy Kill](https://www.youtube.com/watch?v=g0kG272TXVQ), 323,148 view
 - Dưới video: [I’M MAKING DARK SOULS BUT YOU’RE A ROACH..](https://www.youtube.com/watch?v=ttK-EJyBPoo) của Asmongold TV, 1,532,832 view, đăng 2026-12-16
-
-### Thử làm vòng bo bão hẹn giờ reset mỗi khi có quân cờ bị bắt
-- Like: 125
-- Comment gốc: "What if the storm is on a timer that resets every time a piece gets captured"
-- Nên làm: Thử làm vòng bo bão hẹn giờ reset mỗi khi có quân cờ bị bắt
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [FORTNITE CHESS](https://www.youtube.com/watch?v=ESoPiaCCPZk), 14,183,842 view
-- Dưới video: [Making people fight in our chess game #indiegame #gaming #gamedevblog #chessgame](https://www.youtube.com/watch?v=0crrOXyzSps) của Chess Arena Prologue, 756,619 view, đăng 2026-11-28
 
 
 ## Có người làm, chưa viral

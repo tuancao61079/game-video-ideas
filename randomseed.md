@@ -15,14 +15,7 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: chưa thấy video nào
 - Dưới video: [I Simulated 100 Days on a Cruise Ship With One Infected Passenger](https://www.youtube.com/watch?v=CbNBan7Kh7s) của Pressed Run, 465,620 view, đăng 2026-12-03
-
-### Chạy mô phỏng hàng triệu ván cược để tính xác suất một người chơi bị thua liên tiếp 17 lần trong thực tế.
-- Like: 331
-- Comment gốc: "the issue is, i have lost 17 bets straight on stake and lost all my money, how is it even possible? that thing has to be rigged"
-- Nên làm: Chạy mô phỏng hàng triệu ván cược để tính xác suất một người chơi bị thua liên tiếp 17 lần trong thực tế.
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [I Gave 10,000 Players $131,071 Each. The Casino Still Won. #math #probability #statistics](https://www.youtube.com/watch?v=OkD59a6z6wY), 588 view
-- Dưới video: [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8) của Zack D. Films, 2,730,617 view, đăng 2026-12-16
+- Kênh nhỏ: 5K đăng ký, view gấp 91 lần
 
 ### Thống kê danh sách mật khẩu bị lộ xem thử đoán bừa 5 lần thì tỉ lệ trúng mã PIN điện thoại là bao nhiêu.
 - Like: 213
@@ -31,6 +24,7 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: [What is the probability of guessing a 4 digit pin code?](https://www.youtube.com/watch?v=RQPLqE2EQe4), 169,966 view
 - Dưới video: [How they get into your phone in seconds #security #hacks](https://www.youtube.com/watch?v=PGvfPbqbiw8) của Zenz, 1,318,625 view, đăng 2026-12-14
+- Kênh nhỏ: 2K đăng ký, view gấp 619 lần
 
 ### Thu thập độ dài của hàng chục ngàn video YouTube thịnh hành để xem có bao nhiêu video vừa đúng hơn 10 phút.
 - Like: 110
@@ -39,6 +33,15 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: chưa thấy video nào
 - Dưới video: [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY) của CodingWalaXD, 1,016,778 view, đăng 2026-12-10
+- Kênh nhỏ: 9K đăng ký, view gấp 110 lần
+
+### Chạy mô phỏng hàng triệu ván cược để tính xác suất một người chơi bị thua liên tiếp 17 lần trong thực tế.
+- Like: 331
+- Comment gốc: "the issue is, i have lost 17 bets straight on stake and lost all my money, how is it even possible? that thing has to be rigged"
+- Nên làm: Chạy mô phỏng hàng triệu ván cược để tính xác suất một người chơi bị thua liên tiếp 17 lần trong thực tế.
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [I Gave 10,000 Players $131,071 Each. The Casino Still Won. #math #probability #statistics](https://www.youtube.com/watch?v=OkD59a6z6wY), 588 view
+- Dưới video: [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8) của Zack D. Films, 2,730,617 view, đăng 2026-12-16
 
 
 ## Đã có video viral
