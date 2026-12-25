@@ -8,6 +8,24 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 ## Chưa thấy ai làm
 
+### Mô phỏng cơ chế bóng đỏ xanh hút đẩy nhau như nam châm trong game giải đố
+- Like: 386
+- Comment gốc: "What if you make red and blue balls and make it work like a magnet? Red + blue = attract. Blue + blue = red + red = push away? PLEASE STOP WITH THE GOJO REPLYS PLEASE"
+- Nên làm: Mô phỏng cơ chế bóng đỏ xanh hút đẩy nhau như nam châm trong game giải đố
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [Magnetic Balls Puzzle Game Android Game Review](https://www.youtube.com/watch?v=yK5-pjBEjgs), 2,224,936 view
+- Dưới video: [Pull these balls apart in this Patience Balls level! #gaming #games #indiegame](https://www.youtube.com/watch?v=p-b-J5lxpuY) của Rikzu Games, 988,082 view, đăng 2026-12-14
+- Kênh nhỏ: 10K đăng ký, view gấp 92 lần
+
+### Làm quả bóng đứng yên khi nghiêng màn hình, phải dùng bóng khác để đẩy
+- Like: 308
+- Comment gốc: "Idea: A ball that does not move when you tilt, you must push it using other balls."
+- Nên làm: Làm quả bóng đứng yên khi nghiêng màn hình, phải dùng bóng khác để đẩy
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [Bear Maze — Tilt. Roll. Sink Every Ball. (Official Trailer)](https://www.youtube.com/watch?v=5sBibYd6mXs), 18 view
+- Dưới video: [Grow & Divide in this Patience Balls level #indiegame #gaming #game](https://www.youtube.com/watch?v=4FE43LXiE7g) của Rikzu Games, 1,050,720 view, đăng 2026-12-10
+- Kênh nhỏ: 10K đăng ký, view gấp 98 lần
+
 ### Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
 - Like: 285
 - Comment gốc: "Now add Tenet time logic: A ball that enters a reversing portal comes out as a reversed ball."
@@ -50,14 +68,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Video gần giống: [what Mini Thumb War looks like](https://www.youtube.com/watch?v=xD5BRCY_HkA), 6,009,722 view
 - Dưới video: [Finger Parkour - Official Announcement Trailer](https://www.youtube.com/watch?v=XjzOWy8x1A4) của Indie Games Hub, 465,805 view, đăng 2026-12-21
 
-### Mô phỏng cơ chế bóng đỏ xanh hút đẩy nhau như nam châm trong game giải đố
-- Like: 386
-- Comment gốc: "What if you make red and blue balls and make it work like a magnet? Red + blue = attract. Blue + blue = red + red = push away? PLEASE STOP WITH THE GOJO REPLYS PLEASE"
-- Nên làm: Mô phỏng cơ chế bóng đỏ xanh hút đẩy nhau như nam châm trong game giải đố
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [Magnetic Balls Puzzle Game Android Game Review](https://www.youtube.com/watch?v=yK5-pjBEjgs), 2,224,936 view
-- Dưới video: [Pull these balls apart in this Patience Balls level! #gaming #games #indiegame](https://www.youtube.com/watch?v=p-b-J5lxpuY) của Rikzu Games, 988,082 view, đăng 2026-12-14
-
 ### Mô phỏng súng trường lên đạn bằng cách lắc cả khẩu súng thay vì gạt cần gạt
 - Like: 316
 - Comment gốc: "Having a lever rifle but moving the gun instead of the lever would be hilarious"
@@ -65,14 +75,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: [Cursed milsurp reloads](https://www.youtube.com/watch?v=tgenv7WneXc), 32,515,032 view
 - Dưới video: [These guns are blursed #indiegames #fpsgames #roguelite #extractionshooter](https://www.youtube.com/watch?v=iQXAKJuqE-8) của SULFUR - by Perfect Random, 7,731,823 view, đăng 2026-11-30
-
-### Làm quả bóng đứng yên khi nghiêng màn hình, phải dùng bóng khác để đẩy
-- Like: 308
-- Comment gốc: "Idea: A ball that does not move when you tilt, you must push it using other balls."
-- Nên làm: Làm quả bóng đứng yên khi nghiêng màn hình, phải dùng bóng khác để đẩy
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [Bear Maze — Tilt. Roll. Sink Every Ball. (Official Trailer)](https://www.youtube.com/watch?v=5sBibYd6mXs), 18 view
-- Dưới video: [Grow & Divide in this Patience Balls level #indiegame #gaming #game](https://www.youtube.com/watch?v=4FE43LXiE7g) của Rikzu Games, 1,050,720 view, đăng 2026-12-10
 
 ### Tạo boss chuột bất tử có tên "đồng hồ báo thức bị lãng quên" trong game mô phỏng
 - Like: 128
@@ -120,6 +122,24 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 ## Chưa kiểm tra
 
+### Mô phỏng quả bóng băng sẽ tan chảy nếu người chơi di chuyển quá chậm.
+- Like: 462
+- Comment gốc: "What about an ice ball which melts if you’re too slow?"
+- Nên làm: Mô phỏng quả bóng băng sẽ tan chảy nếu người chơi di chuyển quá chậm.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
+- Dưới video: [3 Glue types added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=Nq6l6yV5Q70) của Rikzu Games, 767,645 view, đăng 2026-12-11
+- Kênh nhỏ: 10K đăng ký, view gấp 71 lần
+
+### Thử thêm keo dính vào màn chơi lăn bóng vật lý
+- Like: 109
+- Comment gốc: "The next logical step is to add glue, right?"
+- Nên làm: Thử thêm keo dính vào màn chơi lăn bóng vật lý
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
+- Dưới video: [Ice added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=5jB_7zcDUr4) của Rikzu Games, 377,811 view, đăng 2026-12-06
+- Kênh nhỏ: 10K đăng ký, view gấp 35 lần
+
 ### Mô phỏng thêm các trận chiến đấu giữa các quái vật NPC trong Witcher 3
 - Like: 801
 - Comment gốc: "*Never thought I would see the day of Witcher 3 Monster battles. Please do more Witcher 3 npc battles.*"
@@ -143,14 +163,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa kiểm tra
 - Video gần giống: chưa kiểm tra
 - Dưới video: [xQc Vibe Coded an ADDICTIVE Game](https://www.youtube.com/watch?v=VYtajZU1Dyo) của xQc, 447,418 view, đăng 2026-12-17
-
-### Mô phỏng quả bóng băng sẽ tan chảy nếu người chơi di chuyển quá chậm.
-- Like: 462
-- Comment gốc: "What about an ice ball which melts if you’re too slow?"
-- Nên làm: Mô phỏng quả bóng băng sẽ tan chảy nếu người chơi di chuyển quá chậm.
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
-- Dưới video: [3 Glue types added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=Nq6l6yV5Q70) của Rikzu Games, 767,645 view, đăng 2026-12-11
 
 ### Mô phỏng bàn cờ vua với cơ chế boss The Silent Orchestra làm loạn quân cờ
 - Like: 440
@@ -183,14 +195,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa kiểm tra
 - Video gần giống: chưa kiểm tra
 - Dưới video: [Minecraft But I Can Breed Any Two Mobs | #shorts](https://www.youtube.com/watch?v=zH7p-ul401k) của Joeysaf, 629,588 view, đăng 2026-12-21
-
-### Thử thêm keo dính vào màn chơi lăn bóng vật lý
-- Like: 109
-- Comment gốc: "The next logical step is to add glue, right?"
-- Nên làm: Thử thêm keo dính vào màn chơi lăn bóng vật lý
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
-- Dưới video: [Ice added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=5jB_7zcDUr4) của Rikzu Games, 377,811 view, đăng 2026-12-06
 
 ### Tạo một đài phun ánh sáng thay vì đài phun bóng tối
 - Like: 107

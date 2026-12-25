@@ -53,3 +53,4 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Đã có video viral
 - Video đã làm: [Which bite breaks a Nokia 3310? 📱🦈](https://www.youtube.com/watch?v=mqAG0jGXtFI), 2,465,522 view
 - Dưới video: [Who has the strongest bite ? #games #animalfacts #bite](https://www.youtube.com/watch?v=EmhxORrXM7I) của SatisfyingLab, 6,304,995 view, đăng 2026-12-11
+- Kênh nhỏ: 11K đăng ký, view gấp 562 lần
