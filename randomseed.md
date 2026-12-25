@@ -8,77 +8,72 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 ## Chưa kiểm tra
 
-### How many overhang blocks needed using harmonic series to reach from table to the Moon
-- Góc làm theo: Nếu xếp chồng các lá bài vô hạn nhô ra mép bàn, cần bao nhiêu lá để vươn tới được Mặt Trăng?
-- Cách tìm: Chuỗi điều hòa (harmonic series) trong toán học và khoảng cách trung bình từ Trái Đất tới Mặt Trăng.
+### Explore the book-stacking problem through harmonic series divergence and calculate the real blocks needed to reach infinity.
+- 📐 Giải thích bằng quy luật: Xếp chồng khối hộp thò ra vô tận: Giải thích chuỗi điều hòa và vì sao quy luật này khiến rìa bàn thành vô hạn trên lý thuyết.
+- Cách tìm: Mô phỏng chuỗi phân kỳ điều hòa Harmonic Series trên Python, đối chiếu số khối thực tế cần để vượt 3 lần bàn.
 - Dưới video: [How Blocks Balance Past A Table’s Edge 🤔](https://www.youtube.com/watch?v=vHE_9gQSU1U) của Zack D. Films, 7,848,448 view, đăng 2026-12-06
 
-### Maximum physical height of a salad tower on one plate calculated via angle of repose
-- Góc làm theo: Theo hình học không gian và góc dốc của sốt salad, một thực khách có thể xếp đĩa salad cao tối đa bao nhiêu mét?
-- Cách tìm: Góc nghỉ (angle of repose) của thực phẩm và bán kính đĩa salad tiêu chuẩn.
+### Calculating the mathematically optimal geometry to stack the maximum salad on a single plate.
+- 😄 Họ làm thế, tôi làm thế này: Họ xếp đĩa salad buffet cao ngất ở Pizza Hut, còn tôi tính góc nghiêng tối ưu để đĩa không bao giờ đổ.
+- Cách tìm: Mô phỏng 3D bài toán xếp salad buffet tối ưu thể tích và trọng tâm bằng script Python đơn giản.
 - Dưới video: [Why Pizza Hut Removed Salad Bars In China 🤨](https://www.youtube.com/watch?v=vQutAh3Ld6k) của Zack D. Films, 6,727,189 view, đăng 2026-12-03
 
-### Calculate the exact bankroll required to achieve a 99.9% win rate using the Martingale strategy.
-- Góc làm theo: Cần bao nhiêu vốn để chiến lược Martingale có 99,9% cơ hội thắng 10 đô la ở sòng bài?
-- Cách tìm: Công thức xác suất nhị thức và giới hạn cược bàn roulette công khai.
+### Testing the Martingale betting strategy on millions of real recorded casino roulette spins to see when it fails.
+- 📊 Thống kê dữ liệu: Tôi cào dữ liệu hàng triệu vòng quay roulette thật từ sòng bạc trực tuyến để kiểm tra chiến thuật gấp thếp Martingale sống sót được bao lâu.
+- Cách tìm: Dùng dataset lịch sử quay roulette công khai trên Kaggle, chạy code mô phỏng vốn thực tế đến lúc cháy tài khoản.
 - Dưới video: [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8) của Zack D. Films, 2,730,617 view, đăng 2026-12-16
 
-### Calculating the mathematical probability of losing seventeen consecutive coin flips or 50/50 bets.
-- Comment (331 like): "the issue is, i have lost 17 bets straight on stake and lost all my money, how is it even possible? that thing has to be rigged"
-- Ý: Xác suất để một người thua cược 17 ván liên tiếp thực tế là bao nhiêu?
-- Dưới video: [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8) của Zack D. Films, 2,730,617 view, đăng 2026-12-16
-
-### Calculate the minimum human body weight needed to completely block a standard FIFA goal.
-- Góc làm theo: Một thủ môn cần nặng bao nhiêu kg để che kín 100% khung thành bóng đá theo định luật vật lý và kích thước FIFA?
-- Cách tìm: Kích thước khung thành FIFA và mô hình thể tích, khối lượng cơ thể người tối đa.
+### Analyzing professional soccer goalie BMI and height against save percentages using FBref match data.
+- 📊 Thống kê dữ liệu: Liệu thủ môn to béo có thực sự cản bóng tốt hơn không, hay số liệu bóng đá thực tế chứng minh điều ngược lại?
+- Cách tìm: Dùng dữ liệu FBref và StatsBomb, phân tích tương quan giữa BMI/chiều cao thủ môn với tỷ lệ cứu thua.
 - Dưới video: [Could An Obese Goalie Block Every Shot? 🤨](https://www.youtube.com/watch?v=2rt1Xr8uvUI) của Zack D. Films, 5,886,029 view, đăng 2026-12-05
 
-### Calculate the actual weight of all the stretched-out DNA in the human body combined.
-- Góc làm theo: Nếu nối toàn bộ ADN của một người lại, sợi dây mỏng cỡ phân tử này nặng chính xác bao nhiêu gram?
-- Cách tìm: Khối lượng một cặp bazơ ADN nhân với 6 tỷ cặp, nhân với số tế bào cơ thể.
-- Dưới video: [How Far Could Your DNA Stretch? 🤯](https://www.youtube.com/watch?v=he_E1qVOgtg) của Zack D. Films, 7,497,924 view, đăng 2026-11-29
+### Analyzing leaked password datasets to show how predictable human choice is for 4-digit phone PINs.
+- 📊 Thống kê dữ liệu: Soi kho 10 triệu mật khẩu rò rỉ công khai để xem thói quen đặt mã pin điện thoại của mọi người dễ đoán ra sao.
+- Cách tìm: Dùng tập dữ liệu mật khẩu rò rỉ RockYou hoặc SecLists, phân tích tần suất mã pin 4 và 6 chữ số.
+- Dưới video: [How they get into your phone in seconds #security #hacks](https://www.youtube.com/watch?v=PGvfPbqbiw8) của Zenz, 1,318,625 view, đăng 2026-12-14
 
-### Comparing and combining the total stretched lengths of all human blood vessels and DNA strands.
-- Comment (127 like): "NOW, imagine doing that experiment BOTH with blood vessels AND DNA 😂"
-- Ý: Nếu nối dài cả mạch máu lẫn chuỗi ADN của cơ thể người thì dài bao xa?
-- Dưới video: [How Far Could Your DNA Stretch? 🤯](https://www.youtube.com/watch?v=he_E1qVOgtg) của Zack D. Films, 7,497,924 view, đăng 2026-11-29
+### Using Kuramoto synchronization model on public social media trends data to show how fast collective consensus forms.
+- 📐 Giải thích bằng quy luật: Hàng trăm con lắc tự đồng bộ nhịp giải thích hiện tượng bầy đàn lan truyền xu hướng cực nhanh trên mạng xã hội ra sao.
+- Cách tìm: Mô hình Kuramoto và hiện tượng đồng bộ mạng lưới; phân tích tốc độ lan truyền trào lưu qua dữ liệu tweet công khai.
+- Dưới video: [50 vs 50 metronomes: flip 35, flip them right back, and all 100 still sync 3x faster #physics](https://www.youtube.com/watch?v=dLidr6VaKqE) của Chaos to Order, 1,686,748 view, đăng 2026-12-04
 
-### Exploring what would happen if the entire night sky was completely filled with full moons.
-- Comment (301 like): "Randall just came up with his own question for the next What If - What if we filled the whole sky with full moons?"
-- Ý: Điều gì sẽ xảy ra nếu toàn bộ bầu trời đêm bị lấp đầy bởi mặt trăng tròn?
-- Dưới video: [Can you light a fire with moonlight?](https://www.youtube.com/watch?v=d8qer1Pw8yQ) của xkcd's What If?, 2,032,682 view, đăng 2026-12-08
+### Explain why folding steel follows exponential growth and hits diminishing returns after just 15 folds.
+- 📐 Giải thích bằng quy luật: Gấp kiếm 1000 lần là phi lý, nhưng quy luật hàm mũ và hiệu suất giảm dần giải thích tại sao thợ rèn chỉ dừng ở khoảng 10-15 lần.
+- Cách tìm: Quy luật hàm mũ (2 mũ n) và hiệu suất giảm dần; kiểm tra dữ liệu đo độ tinh khiết thép qua số lần gập.
+- Dưới video: [Was a katana really folded 1000 times?](https://www.youtube.com/watch?v=jAHLVpFjCjc) của Tipping Point Lab, 779,070 view, đăng 2026-11-30
 
-### How long Lake Maracaibo annual lightning strikes could power a modern city if fully harvested
-- Góc làm theo: Hồ Maracaibo hứng 1,2 triệu cú sét mỗi năm, nếu tích trữ toàn bộ năng lượng đó thì thắp sáng được một thành phố bao lâu?
-- Cách tìm: Số liệu sét NASA tại hồ Maracaibo nhân năng lượng trung bình mỗi tia sét (khoảng 1 tỷ Joules).
+### Analyze NASA lightning satellite data to map the most lightning-struck coordinate on Earth.
+- 📊 Thống kê dữ liệu: Tìm tọa độ chính xác trên Trái Đất có tỷ lệ sét đánh cao nhất lịch sử từ dữ liệu vệ tinh NASA.
+- Cách tìm: Tải dữ liệu NASA LIS/OTD để định vị điểm sét đánh dày đặc nhất toàn cầu.
 - Dưới video: [Lightning Strikes This Spot 300 Days A Year](https://www.youtube.com/watch?v=vVvPtfCukBE) của Cleo Abram, 380,145 view, đăng 2026-12-10
 
-### Calculate the exact probability of an astronaut getting hit by a meteorite on the Moon over one year.
-- Góc làm theo: Nếu đứng trên Mặt Trăng một năm, xác suất bị một thiên thạch đâm trúng người là bao nhiêu?
-- Cách tìm: Dữ liệu va chạm thiên thạch của NASA và diện tích bề mặt người.
-- Dưới video: [They Saw 5 Explosions on the Moon](https://www.youtube.com/watch?v=LU2f1nGGVcU) của Cleo Abram, 598,601 view, đăng 2026-11-29
+### Calculate the geometric symmetry score for every country border using Natural Earth GIS geospatial polygon data.
+- 📊 Thống kê dữ liệu: Đất nước nào đối xứng nhất thế giới? Đo chỉ số đối xứng gương của toàn bộ biên giới quốc gia trên bản đồ thế giới.
+- Cách tìm: Dùng dữ liệu biên giới Natural Earth và Shapely trong Python, lật gương từng đa giác quốc gia để tính tỷ lệ trùng khớp.
+- Dưới video: [Are Countries Perfectly Symmetrical #geography #animation](https://www.youtube.com/watch?v=FUNeiL60Fo8) của Had I Known, 578,152 view, đăng 2026-12-02
 
-### Math calculating how many minimum-wage hours are required to fund permanent retirement via 4% rule.
-- Góc làm theo: Theo quy tắc 4% và chi phí sinh hoạt Numbeo, bạn cần cày bao nhiêu giờ lương tối thiểu để được nghỉ hưu trọn đời?
-- Cách tìm: Dữ liệu Numbeo, mức lương tối thiểu các nước và công thức quỹ hưu trí 4%.
+### Analyze global cost of living and life expectancy data to find the mathematically cheapest country to retire early.
+- 📊 Thống kê dữ liệu: Họ ước tính số tiền để nghỉ hưu ở vài nước, còn tôi dùng dữ liệu chi phí sống Numbeo và World Bank để tìm nơi rẻ nhất để sống đến 100 tuổi.
+- Cách tìm: Tải tập dữ liệu Numbeo Cost of Living Index kết hợp World Bank Life Expectancy để tính ngân sách tự do tài chính tối ưu.
 - Dưới video: [How Much Money Do You Need To Stop Working In These Countries? #shorts #country #geography #money](https://www.youtube.com/watch?v=BHwRXHABVKI) của Makeshift Project, 331,623 view, đăng 2026-12-09
 
-### Analyze historical NFL coin toss data to test whether calling first yields a real winning advantage.
-- Góc làm theo: Trong trò tung đồng xu chọn phe trước trận bóng, đội gọi trước có thực sự nắm tỷ lệ thắng cao hơn không?
-- Cách tìm: Thống kê kết quả tung đồng xu và tỷ lệ thắng từ hàng nghìn trận NFL lịch sử.
-- Dưới video: [Taking turns isn't fair. We fixed it.](https://www.youtube.com/watch?v=pOSSpd8mb4Y) của Stand-up Maths, 605,379 view, đăng 2026-11-25
+### They move a champion couch, I checked IKEA catalog data to find items that cannot fit doors.
+- 😄 Họ làm thế, tôi làm thế này: Họ mô phỏng chiếc sofa xoay qua góc ngoặc, còn tôi cào dữ liệu kích thước nội thất IKEA xem món nào không lọt cửa.
+- Cách tìm: Lấy bộ dữ liệu kích thước sản phẩm IKEA trên Kaggle đối chiếu với chuẩn cửa nhà chung cư.
+- Dưới video: [Left Turn, Then a RIGHT Turn… Can the Champion Couch Make It? 🛋️](https://www.youtube.com/watch?v=KBrwXIrgGjQ) của Sim Curious, 270,576 view, đăng 2026-12-10
 
-### How many rolls of tape peeling in vacuum produce enough X-rays for a medical chest scan
-- Góc làm theo: Cần bóc bao nhiêu cuộn băng dính cùng lúc trong chân không để chụp được một tấm X-quang ngực hoàn chỉnh?
-- Cách tìm: Công suất phát tia X từ thí nghiệm triboluminescence của Nature và liều bức xạ chụp X-quang.
-- Dưới video: [Can a roll of tape really make X-rays?](https://www.youtube.com/watch?v=t81DrYDi3As) của Veritasium, 549,009 view, đăng 2026-11-26
+### Analyze Billboard Hot 100 historical charts to find the most inescapably persistent songs in music history.
+- 📊 Thống kê dữ liệu: Bài hát không thể né mỗi năm: Dùng dữ liệu bảng xếp hạng Billboard để tìm xem bài nào thực sự ám ảnh lâu nhất lịch sử.
+- Cách tìm: Dùng Billboard Hot 100 lịch sử trên Kaggle, lọc ca khúc trụ top 10 nhiều tuần liên tục nhất qua các thập kỷ.
+- Dưới video: [The song you couldn't escape each year 🎧 Play these sounds with the Kartier Piano @DJ_Kartier](https://www.youtube.com/watch?v=xJKdFOUZA5s) của Marble Music 4D, 311,358 view, đăng 2026-12-02
 
-### Calculate which athlete makes the most money per actual second of active gameplay.
-- Góc làm theo: Vận động viên môn nào kiếm được nhiều tiền nhất trên mỗi giây thi đấu thực tế?
-- Cách tìm: Thu nhập Forbes chia cho tổng số giây thi đấu chính thức trong năm.
-- Dưới video: [HOW MUCH MONEY DO ATHLETES MAKE DEPENDING ON THEIR SPORT](https://www.youtube.com/watch?v=LoX5MuMhSC0) của Zero Bounce, 389,653 view, đăng 2026-12-01
+### Examining whether the 80/20 rule explains competitive Pokemon pick rates using Smogon usage statistics.
+- 📐 Giải thích bằng quy luật: Tại sao trong hàng trăm Pokémon thi đấu, chỉ có vài con thống trị bảng xếp hạng theo đúng quy luật lũy thừa 80/20?
+- Cách tìm: Quy luật 80/20 (Power Law): phân tích dữ liệu Smogon xem 20% Pokémon chiếm bao nhiêu phần trăm lượt chọn.
+- Dưới video: [I Simulated 157,000 Battles to Rank All 251 Gen 2 Pokémon](https://www.youtube.com/watch?v=mqrm78FmrN0) của Gym Leader Matt, 152,463 view, đăng 2026-12-11
 
-### Calculate the exact fall time through Earth's center using realistic PREM density profiles.
-- Góc làm theo: Nếu thả rơi một quả tạ xuyên qua tâm Trái Đất, mất bao nhiêu phút để nó sang đến đầu bên kia theo mô hình mật độ PREM?
-- Cách tìm: Mô hình mật độ lòng đất PREM và phương trình tích phân chuyển động rơi tự do.
-- Dưới video: [What If You Dig A Hole Through The Earth?](https://www.youtube.com/watch?v=9GdK1ZAUaCQ) của Cleo Abram, 171,557 view, đăng 2026-12-04
+### Mining Amazon Reviews dataset on Kaggle to find completely useless gag products with near-perfect ratings.
+- 📊 Thống kê dữ liệu: Tôi quét hàng chục nghìn đánh giá sản phẩm Amazon để tìm món đồ vô dụng nhất vẫn đạt 5 sao.
+- Cách tìm: Tập dữ liệu Amazon Customer Reviews trên Kaggle, lọc sản phẩm trò đùa có đánh giá 5 sao bất thường.
+- Dưới video: [Ranking Funniest Products Ever😜… #funny #usa #viral #america #ranking #products](https://www.youtube.com/watch?v=3rBistmtRJk) của Rank Liminal, 117,188 view, đăng 2026-12-13
