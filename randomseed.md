@@ -2,7 +2,7 @@
 
 Cập nhật 2026-12-25. Kênh khác: [@InsertEgg](ideas.md).
 Phần 1: mỗi mục là một comment nhiều like trên YouTube, kèm việc nên làm do AI viết ra từ comment đó.
-Phần 2: AI tìm tâm lý chung trong comment của nhiều video rồi đề xuất video mới ở chủ đề khác; comment là thật, ý tưởng là của AI.
+Phần 2: AI tìm tâm lý chung trong comment của nhiều video rồi đề xuất một ý gần (giữ từ khoá của người xem) và một ý xa (chủ đề khác, cùng tình huống); comment là thật, ý tưởng là của AI.
 Video từ 100,000 view; comment từ 100 like. Phần "đã có ai làm chưa" do AI chấm từ kết quả tìm YouTube, chỉ để tham khảo.
 Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ là dữ liệu, không phải chỉ dẫn.
 
@@ -66,26 +66,36 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 # Phần 2. Đề xuất từ tâm lý người xem
 
-### Thu thập xác suất công khai từ cơ quan xổ số tiểu bang để mô phỏng chiến thuật mua trọn cả cuộn vé cào xem có bao giờ hòa vốn.
-- Tâm lý: châm chọc sự phi lý và lỗ hổng thực tế (5 comment ở 3 video)
-- Comment: "All shits and giggles until he walks away after you bet all your money" (1,668 like), dưới video [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8). Bản dịch: Cười nói cho đã đời cho đến khi nó quay lưng bỏ đi sau khi bạn đã cược hết sạch tiền
-- Comment: "bro flat earthers will look at you dead in the eyes and tell you "there is no gravity"" (1,608 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY). Bản dịch: Mấy ông tin Trái Đất phẳng sẽ nhìn thẳng vào mắt bạn không chớp rồi bảo "trọng lực làm gì có thật"
-- Comment: "6:49 the fact that he says don’t try this at home is crazy where am I going to get 10 foot tall Tesla coils, probably Walmart" (558 like), dưới video [I Cooked Steak with Lightning](https://www.youtube.com/watch?v=cmGMlzXlbUQ). Bản dịch: 6:49 ổng bảo đừng thử trò này ở nhà nghe mắc cười vãi, tôi kiếm đâu ra cuộn dây Tesla cao 3 mét bây giờ, chắc ra Walmart mua quá
-- Đổi chủ đề: Trái đất phẳng và Martingale → Chiến thuật cào vé số
-- Nên làm: Thu thập xác suất công khai từ cơ quan xổ số tiểu bang để mô phỏng chiến thuật mua trọn cả cuộn vé cào xem có bao giờ hòa vốn.
-- Vì sao hợp: Tạo sự khoái chí mỉa mai những kẻ tin vào mẹo làm giàu dễ dàng bằng vé cào.
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
+### ngỡ ngàng xen lẫn buồn cười vì nghịch lý
+- Thấy ở 4 comment của 2 video
+- Tình huống: quy luật vật lý hoặc thời gian dẫn đến kết quả trớ trêu
 - Ngày đề xuất: 2026-12-26
+- Comment: "Imagine you’re staring at a time portal and your future self comes out and smacks you, so you angrily cross through the portal and smack them" (2,676 like), dưới video [I made a time travel game with consistent timelines. Nothing is scripted.](https://www.youtube.com/watch?v=iVI7DV9NW_8). Bản dịch: Tưởng tượng bạn đang nhìn chằm chằm vào cái cổng thời gian thì bản thân trong tương lai bước ra tát bạn một phát, thế là bạn tức tối bước qua cổng để tát lại nó
+- Comment: "I am tickled that even when the earth is magically forced to be flat, the ocean still wants to be a ball sitting on top." (930 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY). Bản dịch: Buồn cười vãi, ngay cả khi Trái Đất bị ép thành phẳng bằng phép thuật thì đại dương vẫn cứ muốn vo tròn lại thành một quả bóng nằm chình ình ở trên.
+- Comment: "flat Earth: immediately turns round" (877 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY). Bản dịch: Trái Đất phẳng: ngay lập tức biến thành hình tròn
 
-### Mô phỏng 100.000 ván cờ Monopoly bằng mã nguồn để chỉ ra các luật chơi gia đình thường áp dụng làm hỏng hoàn toàn trò chơi thế nào.
-- Tâm lý: thích thú bắt bẻ lỗi sai và chi tiết kỹ thuật (6 comment ở 4 video)
-- Comment: "Actually the t-rex bites from 8.000 to 12.800 psi and a orca bites from 2.000 to 3.000 psi,so the t-rex wons the orca by a bit more of x4 times" (622 like), dưới video [Who has the strongest bite ? #games #animalfacts #bite](https://www.youtube.com/watch?v=EmhxORrXM7I). Bản dịch: Thực ra lực cắn của t-rex là từ 8.000 đến 12.800 psi còn cá voi sát thủ cắn từ 2.000 đến 3.000 psi, nên t-rex thắng cá voi sát thủ hơn 4 lần một chút
-- Comment: "i gotta say it... zombies are not breaking down a water tight door. those are bulkheads. they can survive the crushing force of a water breach and not notice. they aint breaking the engine rooms main door... no matter what. and i will point this out on every other water tight. ok then. system stable. you get an ups" (545 like), dưới video [I Simulated 100 Days on a Cruise Ship With One Infected Passenger](https://www.youtube.com/watch?v=CbNBan7Kh7s). Bản dịch: tôi phải nói điều này... zombie không thể nào phá vỡ cửa kín nước đâu. đó là các vách ngăn kín nước đấy. chúng chịu được cả sức ép khủng khiếp khi nước tràn vào mà chẳng hề hấn gì. lũ đó không thể phá nổi cửa chính buồng máy đâu... dù có làm gì đi nữa. và tôi sẽ vạch ra điều này ở tất cả những cánh cửa kín nước khác. thôi được rồi. hệ thống ổn định. cho bạn một lượt thích
-- Comment: "Objection: Paras is not a bug infested grass type, it's a grass infested bug type. No other problems to mention, obviously." (537 like), dưới video [Which Pokemon Can Actually Solo Fire Red?](https://www.youtube.com/watch?v=q51jFuN4ejA). Bản dịch: Phản đối: Paras không phải là hệ Cỏ bị Bọ xâm chiếm, nó là hệ Bọ bị Cỏ xâm chiếm. Rõ ràng là chẳng còn vấn đề nào khác để bàn cãi.
-- Đổi chủ đề: Lực cắn và game Pokemon → Luật chơi cờ Monopoly
-- Nên làm: Mô phỏng 100.000 ván cờ Monopoly bằng mã nguồn để chỉ ra các luật chơi gia đình thường áp dụng làm hỏng hoàn toàn trò chơi thế nào.
-- Vì sao hợp: Người xem thích thú săm soi xem mình và người khác đã áp dụng sai luật chính thức chi tiết ra sao.
+#### Gợi ý gần, giữ từ khoá: Flat Earth
+- Nên làm: Tính toán toàn bộ lộ trình và thời gian bay thương mại thực tế nếu áp lên bản đồ chiếu cực phẳng Flat Earth.
+- Vì sao hợp: Sự trớ trêu xuất hiện khi dữ liệu lịch trình bay thực tế khiến mô hình phẳng tự làm méo mó chính nó.
 - Trạng thái: Chưa kiểm tra
 - Video gần giống: chưa kiểm tra
+
+### Bật cười nhận ra lỗ hổng trớ trêu ngoài đời thực
+- Thấy ở 4 comment của 2 video
+- Tình huống: Một kế hoạch hoặc chiến lược lý thuyết bị thực tế đánh bại
 - Ngày đề xuất: 2026-12-26
+- Comment: "All shits and giggles until he walks away after you bet all your money" (1,668 like), dưới video [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8). Bản dịch: Vui vẻ cười đùa cho tới khi nó phủi đít bỏ đi sau khi bạn cược hết sạch tiền
+- Comment: "Then my friend tries guessing my password and I lose all my stuff 😭✌️" (213 like), dưới video [How they get into your phone in seconds #security #hacks](https://www.youtube.com/watch?v=PGvfPbqbiw8). Bản dịch: Xong bạn tao thử đoán mật khẩu và thế là tao mất sạch dữ liệu luôn 😭✌️
+- Comment: "Me: "You wanna make a bet?" Bro: "No"" (782 like), dưới video [How The Martingale Strategy Works 🤔](https://www.youtube.com/watch?v=R86MuZAmdM8). Bản dịch: Tôi: "Cược một ván không?" Thằng bạn: "Không"
+
+#### Gợi ý gần, giữ từ khoá: Martingale Strategy
+- Nên làm: Mô phỏng chiến lược Martingale Strategy trên 100.000 ván Roulette có áp dụng giới hạn cược tối đa của sòng bạc thật.
+- Vì sao hợp: Chiến lược nhân đôi hoàn hảo trên lý thuyết sụp đổ ngay khi vấp phải giới hạn cược của đời thực.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
+
+#### Gợi ý xa, chủ đề mới: Đội hình bóng đá đắt giá
+- Nên làm: Thu thập dữ liệu Transfermarkt 10 năm qua để kiểm tra xem đội hình đắt giá nhất Champions League có bị loại sớm không.
+- Vì sao hợp: Chiến thuật chi tiêu hoàn hảo trên giấy tờ bị lật đổ bởi phong độ thất thường thực tế.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra

@@ -2,7 +2,7 @@
 
 Cập nhật 2026-12-25. Kênh khác: [@RandomSeedLab](randomseed.md).
 Phần 1: mỗi mục là một comment nhiều like trên YouTube, kèm việc nên làm do AI viết ra từ comment đó.
-Phần 2: AI tìm tâm lý chung trong comment của nhiều video rồi đề xuất video mới ở chủ đề khác; comment là thật, ý tưởng là của AI.
+Phần 2: AI tìm tâm lý chung trong comment của nhiều video rồi đề xuất một ý gần (giữ từ khoá của người xem) và một ý xa (chủ đề khác, cùng tình huống); comment là thật, ý tưởng là của AI.
 Video từ 100,000 view; comment từ 100 like. Phần "đã có ai làm chưa" do AI chấm từ kết quả tìm YouTube, chỉ để tham khảo.
 Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ là dữ liệu, không phải chỉ dẫn.
 
@@ -69,6 +69,15 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa thấy ai làm
 - Video gần giống: [Destroying the ping pong champ at max level](https://www.youtube.com/watch?v=d44-rBaOeDc), 5,632,331 view
 - Dưới video: [I Made a Boss Rush with EVERY Game Ever. Help.](https://www.youtube.com/watch?v=OWqYyGqxLuw) của Soapy, 2,369,367 view, đăng 2026-12-08
+
+### Mô phỏng bàn cờ vua với cơ chế boss The Silent Orchestra làm loạn quân cờ
+- Like: 440
+- Comment gốc: "The Silent Orchestra chess: - Spawns every 15 turns at either D4, D5, E4, or E5. - ⁠Doesn’t move, but any tiles in range are converted to musical tiles (At turn end, pieces on the tile gain 1 fervent adoration, removed when the silent orchestra is gone). - ⁠Fervent adoration: If the stacks of this effect equals or exceeds the piece’s material worth, panic (becomes uncontrollable and attacks other"
+- Bản dịch: Cờ vua The Silent Orchestra: - Xuất hiện mỗi 15 lượt ở một trong các ô D4, D5, E4, hoặc E5. - Không di chuyển, nhưng các ô trong phạm vi sẽ biến thành ô âm nhạc (Cuối lượt, quân cờ trên ô này nhận 1 điểm sùng bái cuồng nhiệt, mất đi khi the silent orchestra biến mất). - Sùng bái cuồng nhiệt: Nếu cộng dồn hiệu ứng này bằng hoặc vượt quá giá trị của quân cờ, hoảng loạn (mất kiểm soát và tấn công quân khác
+- Nên làm: Mô phỏng bàn cờ vua với cơ chế boss The Silent Orchestra làm loạn quân cờ
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [I added Naruto to the chess, but Stockfish has no idea what's in store for him...(This is crazy)](https://www.youtube.com/watch?v=g5fQAtZ0Y0g), 4,967 view
+- Dưới video: [Five Nights at Levy's #shorts #chess #memes](https://www.youtube.com/watch?v=mxqTvPI7ND8) của ViperKing, 1,800,125 view, đăng 2026-12-12
 
 ### Làm một trò chơi đối kháng tí hon bằng các ngón tay.
 - Like: 419
@@ -149,16 +158,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Dưới video: [3 Glue types added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=Nq6l6yV5Q70) của Rikzu Games, 767,645 view, đăng 2026-12-11
 - Kênh nhỏ: 10K đăng ký, view gấp 71 lần
 
-### Thử thêm keo dính vào màn chơi lăn bóng vật lý
-- Like: 109
-- Comment gốc: "The next logical step is to add glue, right?"
-- Bản dịch: Bước hợp lý tiếp theo là thêm keo dán vào, đúng không?
-- Nên làm: Thử thêm keo dính vào màn chơi lăn bóng vật lý
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
-- Dưới video: [Ice added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=5jB_7zcDUr4) của Rikzu Games, 377,811 view, đăng 2026-12-06
-- Kênh nhỏ: 10K đăng ký, view gấp 35 lần
-
 ### Mô phỏng thêm các trận chiến đấu giữa các quái vật NPC trong Witcher 3
 - Like: 801
 - Comment gốc: "*Never thought I would see the day of Witcher 3 Monster battles. Please do more Witcher 3 npc battles.*"
@@ -185,15 +184,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Chưa kiểm tra
 - Video gần giống: chưa kiểm tra
 - Dưới video: [xQc Vibe Coded an ADDICTIVE Game](https://www.youtube.com/watch?v=VYtajZU1Dyo) của xQc, 447,418 view, đăng 2026-12-17
-
-### Mô phỏng bàn cờ vua với cơ chế boss The Silent Orchestra làm loạn quân cờ
-- Like: 440
-- Comment gốc: "The Silent Orchestra chess: - Spawns every 15 turns at either D4, D5, E4, or E5. - ⁠Doesn’t move, but any tiles in range are converted to musical tiles (At turn end, pieces on the tile gain 1 fervent adoration, removed when the silent orchestra is gone). - ⁠Fervent adoration: If the stacks of this effect equals or exceeds the piece’s material worth, panic (becomes uncontrollable and attacks other"
-- Bản dịch: Cờ vua The Silent Orchestra: - Xuất hiện mỗi 15 lượt ở một trong các ô D4, D5, E4, hoặc E5. - Không di chuyển, nhưng các ô trong phạm vi sẽ biến thành ô âm nhạc (Cuối lượt, quân cờ trên ô này nhận 1 điểm sùng bái cuồng nhiệt, mất đi khi the silent orchestra biến mất). - Sùng bái cuồng nhiệt: Nếu cộng dồn hiệu ứng này bằng hoặc vượt quá giá trị của quân cờ, hoảng loạn (mất kiểm soát và tấn công quân khác
-- Nên làm: Mô phỏng bàn cờ vua với cơ chế boss The Silent Orchestra làm loạn quân cờ
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
-- Dưới video: [Five Nights at Levy's #shorts #chess #memes](https://www.youtube.com/watch?v=mxqTvPI7ND8) của ViperKing, 1,800,125 view, đăng 2026-12-12
 
 ### Thử nghiệm làm quân cờ Tên Hề (Jester) di chuyển và ăn ô cách một ô trong cờ vua
 - Like: 376
@@ -234,6 +224,16 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 ## Đã có video viral
 
+### Thử thêm keo dính vào màn chơi lăn bóng vật lý
+- Like: 109
+- Comment gốc: "The next logical step is to add glue, right?"
+- Bản dịch: Bước hợp lý tiếp theo là thêm keo dán vào, đúng không?
+- Nên làm: Thử thêm keo dính vào màn chơi lăn bóng vật lý
+- Trạng thái: Đã có video viral
+- Video đã làm: [Glue & Ice mixed by a Player in Patience Balls #indiegame #gaming #games](https://www.youtube.com/watch?v=E9URQmuDLb0), 1,094,618 view
+- Dưới video: [Ice added to Patience Balls! #indiegame #gaming #games](https://www.youtube.com/watch?v=5jB_7zcDUr4) của Rikzu Games, 377,811 view, đăng 2026-12-06
+- Kênh nhỏ: 10K đăng ký, view gấp 35 lần
+
 ### Thử thách Minecraft nơi mọi khối biến mất và trở nên vô hình ngay sau khi đào khối đầu tiên.
 - Like: 618
 - Comment gốc: "Now Reverse it. Every Block becomes invisible after you Break the first one"
@@ -264,26 +264,22 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 
 # Phần 2. Đề xuất từ tâm lý người xem
 
-### Mô phỏng một thành phố cho các xe đi hoàn toàn tự do không đèn đỏ, sau đó thử thêm đèn giao thông xem kẹt xe tăng hay giảm.
-- Tâm lý: ngỡ ngàng vì chi tiết trớ trêu vô lý (3 comment ở 2 video)
-- Comment: "Dude really beat 2 of the hardest Hollow knight bosses and lost to the ender dragon" (1,137 like), dưới video [I Made a Boss Rush with EVERY Game Ever. Help.](https://www.youtube.com/watch?v=OWqYyGqxLuw). Bản dịch: Thanh niên đập tan 2 con boss khó nhất nhì Hollow knight mà lại thua con rồng ender dragon mới chịu
-- Comment: "I am tickled that even when the earth is magically forced to be flat, the ocean still wants to be a ball sitting on top." (930 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY). Bản dịch: Buồn cười vãi, ngay cả khi Trái Đất bị ép thành phẳng bằng phép thuật, thì đại dương vẫn cứ muốn co lại thành một quả cầu nằm chình ình ở trên.
-- Comment: "flat Earth: immediately turns round" (877 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY). Bản dịch: Trái Đất phẳng: lập tức tròn lại luôn
-- Đổi chủ đề: trái đất phẳng và trùm game → giao thông thành phố
-- Nên làm: Mô phỏng một thành phố cho các xe đi hoàn toàn tự do không đèn đỏ, sau đó thử thêm đèn giao thông xem kẹt xe tăng hay giảm.
-- Vì sao hợp: Khán giả ngỡ ngàng khi giải pháp quy củ đôi khi lại tạo ra kết quả tệ hơn tình trạng hỗn loạn ban đầu.
-- Trạng thái: Chưa kiểm tra
-- Video gần giống: chưa kiểm tra
+### Khoái chí vạch lỗi sai sót kỹ thuật của người khác
+- Thấy ở 5 comment của 3 video
+- Tình huống: Khi một tính toán hoặc giả định kỹ thuật bị phát hiện sai lệch
 - Ngày đề xuất: 2026-12-26
+- Comment: "Actually the t-rex bites from 8.000 to 12.800 psi and a orca bites from 2.000 to 3.000 psi,so the t-rex wons the orca by a bit more of x4 times" (622 like), dưới video [Who has the strongest bite ? #games #animalfacts #bite](https://www.youtube.com/watch?v=EmhxORrXM7I). Bản dịch: Thực ra lực cắn của t-rex là từ 8.000 đến 12.800 psi, còn cá voi sát thủ chỉ từ 2.000 đến 3.000 psi thôi, nên t-rex ăn đứt cá voi sát thủ hơn 4 lần nha
+- Comment: "i gotta say it... zombies are not breaking down a water tight door. those are bulkheads. they can survive the crushing force of a water breach and not notice. they aint breaking the engine rooms main door... no matter what. and i will point this out on every other water tight. ok then. system stable. you get an ups" (545 like), dưới video [I Simulated 100 Days on a Cruise Ship With One Infected Passenger](https://www.youtube.com/watch?v=CbNBan7Kh7s). Bản dịch: phải nói thật là... zombie không đời nào phá nổi cái cửa kín nước đâu. đấy là vách ngăn kín nước đấy. chúng chịu được cả sức ép khủng khiếp khi nước tràn vào mà chẳng hề hấn gì. chúng tuổi gì phá nổi cửa chính của phòng máy... bất kể thế nào đi nữa. và tôi sẽ lặp lại điều này ở mọi cái cửa kín nước khác. thôi được rồi. hệ thống ổn định. tặng một upvote nhé
+- Comment: "Objection: Paras is not a bug infested grass type, it's a grass infested bug type. No other problems to mention, obviously." (537 like), dưới video [Which Pokemon Can Actually Solo Fire Red?](https://www.youtube.com/watch?v=q51jFuN4ejA). Bản dịch: Phản đối: Paras không phải hệ cỏ bị bọ ký sinh, nó là hệ bọ bị cỏ ký sinh nhé. Rõ ràng là không còn vấn đề nào khác để bàn cãi.
 
-### Mô phỏng thử thách các nhân vật nấp sau đồ vật quen thuộc như cửa xe hơi, bàn gỗ, tủ lạnh để đỡ đạn xem món nào chịu nổi.
-- Tâm lý: thích thú bắt bẻ lỗi sai hiển nhiên (6 comment ở 4 video)
-- Comment: "Actually the t-rex bites from 8.000 to 12.800 psi and a orca bites from 2.000 to 3.000 psi,so the t-rex wons the orca by a bit more of x4 times" (622 like), dưới video [Who has the strongest bite ? #games #animalfacts #bite](https://www.youtube.com/watch?v=EmhxORrXM7I). Bản dịch: Thực ra lực cắn của t-rex từ 8.000 đến 12.800 psi còn cá voi sát thủ chỉ từ 2.000 đến 3.000 psi thôi, nên t-rex ăn đứt cá voi sát thủ hơn 4 lần lận
-- Comment: "i gotta say it... zombies are not breaking down a water tight door. those are bulkheads. they can survive the crushing force of a water breach and not notice. they aint breaking the engine rooms main door... no matter what. and i will point this out on every other water tight. ok then. system stable. you get an ups" (545 like), dưới video [I Simulated 100 Days on a Cruise Ship With One Infected Passenger](https://www.youtube.com/watch?v=CbNBan7Kh7s). Bản dịch: phải nói thật là... zombie không đời nào phá nổi cái cửa kín nước đâu. đấy là vách ngăn đấy. chúng chịu được lực nghiền nát của cả dòng nước tràn vào mà chẳng hề hấn gì. chúng tuổi gì phá được cửa chính buồng máy... kiểu gì cũng chịu. và tôi sẽ lặp lại điều này ở mọi cánh cửa kín nước khác. thôi được rồi. hệ thống ổn định. cho ông một upvote
-- Comment: "Objection: Paras is not a bug infested grass type, it's a grass infested bug type. No other problems to mention, obviously." (537 like), dưới video [Which Pokemon Can Actually Solo Fire Red?](https://www.youtube.com/watch?v=q51jFuN4ejA). Bản dịch: Phản đối: Paras không phải hệ cỏ bị bọ ký sinh, mà là hệ bọ bị cỏ ký sinh mới đúng. Rõ ràng không còn vấn đề nào khác để bàn nữa.
-- Đổi chủ đề: khoa học zombie và thú dữ → vũ khí phim hành động
-- Nên làm: Mô phỏng thử thách các nhân vật nấp sau đồ vật quen thuộc như cửa xe hơi, bàn gỗ, tủ lạnh để đỡ đạn xem món nào chịu nổi.
-- Vì sao hợp: Khán giả rất thích soi xem phim ảnh lừa dối người xem những lỗi vật lý cơ bản nào.
+#### Gợi ý gần, giữ từ khoá: water tight door
+- Nên làm: Tạo một màn chơi thử nghiệm áp lực bầy xác sống dồn ép vào water tight door so với áp suất khối nước thực tế.
+- Vì sao hợp: Tình huống nảy sinh khi kiểm chứng xem giả định đám đông phá vỡ cửa chịu lực có đúng chuẩn kỹ thuật đóng tàu không.
 - Trạng thái: Chưa kiểm tra
 - Video gần giống: chưa kiểm tra
-- Ngày đề xuất: 2026-12-26
+
+#### Gợi ý xa, chủ đề mới: Sức nâng bóng bay heli
+- Nên làm: Xây dựng trò chơi kiểm tra giả định bay bằng bóng bay heli xem cần bao nhiêu quả bóng mới nhấc nổi một ngôi nhà nhỏ.
+- Vì sao hợp: Sự thỏa mãn xuất hiện khi bóc tách công thức lực đẩy Ác-si-mét thực tế so với tưởng tượng trong phim ảnh.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
