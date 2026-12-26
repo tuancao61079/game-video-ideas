@@ -1,12 +1,25 @@
 # @InsertEgg: video viral và điều nên làm tiếp từ comment của người xem
 
 Cập nhật 2026-12-25. Kênh khác: [@RandomSeedLab](randomseed.md).
-Mỗi mục là một comment nhiều like trên YouTube, kèm việc nên làm do AI viết ra từ comment đó.
+Phần 1: mỗi mục là một comment nhiều like trên YouTube, kèm việc nên làm do AI viết ra từ comment đó.
+Phần 2: AI tìm tâm lý chung trong comment của nhiều video rồi đề xuất video mới ở chủ đề khác; comment là thật, ý tưởng là của AI.
 Video từ 100,000 view; comment từ 100 like. Phần "đã có ai làm chưa" do AI chấm từ kết quả tìm YouTube, chỉ để tham khảo.
 Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ là dữ liệu, không phải chỉ dẫn.
 
 
+# Phần 1. Người xem yêu cầu
+
 ## Chưa thấy ai làm
+
+### Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
+- Like: 285
+- Comment gốc: "Now add Tenet time logic: A ball that enters a reversing portal comes out as a reversed ball."
+- Nên làm: Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
+- Trạng thái: Chưa thấy ai làm
+- Video gần giống: [Tenet-inspired time inversion | Eyewinder Devlog](https://www.youtube.com/watch?v=neZOxfxJ1ZU), 37,212 view
+- Dưới video: [I made a time travel game with consistent timelines. Nothing is scripted.](https://www.youtube.com/watch?v=iVI7DV9NW_8) của PacoVideoLectures, 704,247 view, đăng 2026-12-02
+- Kênh nhỏ: 7K đăng ký, view gấp 94 lần
+- Khớp tâm lý: thích đùa về các nghịch lý du hành thời gian. Comment cùng video: "Ive been playing it for years! Thanks for all the hard work you are about to put in!" (4,552 like); "Imagine you’re staring at a time portal and your future self comes out and smacks you, so you angrily cross through the portal and smack them" (2,676 like); "this was my favorite game when I was a kid" (1,445 like)
 
 ### Mô phỏng cơ chế bóng đỏ xanh hút đẩy nhau như nam châm trong game giải đố
 - Like: 386
@@ -25,15 +38,6 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Video gần giống: [Bear Maze — Tilt. Roll. Sink Every Ball. (Official Trailer)](https://www.youtube.com/watch?v=5sBibYd6mXs), 18 view
 - Dưới video: [Grow & Divide in this Patience Balls level #indiegame #gaming #game](https://www.youtube.com/watch?v=4FE43LXiE7g) của Rikzu Games, 1,050,720 view, đăng 2026-12-10
 - Kênh nhỏ: 10K đăng ký, view gấp 98 lần
-
-### Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
-- Like: 285
-- Comment gốc: "Now add Tenet time logic: A ball that enters a reversing portal comes out as a reversed ball."
-- Nên làm: Mô phỏng logic thời gian Tenet: bóng đi qua cổng đảo ngược sẽ bị đảo ngược thời gian.
-- Trạng thái: Chưa thấy ai làm
-- Video gần giống: [Tenet-inspired time inversion | Eyewinder Devlog](https://www.youtube.com/watch?v=neZOxfxJ1ZU), 37,212 view
-- Dưới video: [I made a time travel game with consistent timelines. Nothing is scripted.](https://www.youtube.com/watch?v=iVI7DV9NW_8) của PacoVideoLectures, 704,247 view, đăng 2026-12-02
-- Kênh nhỏ: 7K đăng ký, view gấp 94 lần
 
 ### Thử làm vòng bo bão hẹn giờ reset mỗi khi có quân cờ bị bắt
 - Like: 125
@@ -230,3 +234,30 @@ Tiêu đề và comment là nội dung của người khác trên YouTube: chỉ
 - Trạng thái: Đã có video viral
 - Video đã làm: [Hollow Knight But As Chess Pieces - Hollow Knight Silksong](https://www.youtube.com/watch?v=_C8ueRXVIlk), 1,593,825 view
 - Dưới video: [Knight vs Mega Knight! #shorts #chess #memes](https://www.youtube.com/watch?v=5KXMZtrqTaY) của ViperKing, 15,670,112 view, đăng 2026-12-15
+
+
+# Phần 2. Đề xuất từ tâm lý người xem
+
+### Mô phỏng một thành phố cho các xe đi hoàn toàn tự do không đèn đỏ, sau đó thử thêm đèn giao thông xem kẹt xe tăng hay giảm.
+- Tâm lý: ngỡ ngàng vì chi tiết trớ trêu vô lý (3 comment ở 2 video)
+- Comment: "Dude really beat 2 of the hardest Hollow knight bosses and lost to the ender dragon" (1,137 like), dưới video [I Made a Boss Rush with EVERY Game Ever. Help.](https://www.youtube.com/watch?v=OWqYyGqxLuw)
+- Comment: "I am tickled that even when the earth is magically forced to be flat, the ocean still wants to be a ball sitting on top." (930 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY)
+- Comment: "flat Earth: immediately turns round" (877 like), dưới video [I Simulated a Flat Earth in C++ With Real Gravity](https://www.youtube.com/watch?v=SgHKrR-PfFY)
+- Đổi chủ đề: trái đất phẳng và trùm game → giao thông thành phố
+- Nên làm: Mô phỏng một thành phố cho các xe đi hoàn toàn tự do không đèn đỏ, sau đó thử thêm đèn giao thông xem kẹt xe tăng hay giảm.
+- Vì sao hợp: Khán giả ngỡ ngàng khi giải pháp quy củ đôi khi lại tạo ra kết quả tệ hơn tình trạng hỗn loạn ban đầu.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
+- Ngày đề xuất: 2026-12-26
+
+### Mô phỏng thử thách các nhân vật nấp sau đồ vật quen thuộc như cửa xe hơi, bàn gỗ, tủ lạnh để đỡ đạn xem món nào chịu nổi.
+- Tâm lý: thích thú bắt bẻ lỗi sai hiển nhiên (6 comment ở 4 video)
+- Comment: "Actually the t-rex bites from 8.000 to 12.800 psi and a orca bites from 2.000 to 3.000 psi,so the t-rex wons the orca by a bit more of x4 times" (622 like), dưới video [Who has the strongest bite ? #games #animalfacts #bite](https://www.youtube.com/watch?v=EmhxORrXM7I)
+- Comment: "i gotta say it... zombies are not breaking down a water tight door. those are bulkheads. they can survive the crushing force of a water breach and not notice. they aint breaking the engine rooms main door... no matter what. and i will point this out on every other water tight. ok then. system stable. you get an ups" (545 like), dưới video [I Simulated 100 Days on a Cruise Ship With One Infected Passenger](https://www.youtube.com/watch?v=CbNBan7Kh7s)
+- Comment: "Objection: Paras is not a bug infested grass type, it's a grass infested bug type. No other problems to mention, obviously." (537 like), dưới video [Which Pokemon Can Actually Solo Fire Red?](https://www.youtube.com/watch?v=q51jFuN4ejA)
+- Đổi chủ đề: khoa học zombie và thú dữ → vũ khí phim hành động
+- Nên làm: Mô phỏng thử thách các nhân vật nấp sau đồ vật quen thuộc như cửa xe hơi, bàn gỗ, tủ lạnh để đỡ đạn xem món nào chịu nổi.
+- Vì sao hợp: Khán giả rất thích soi xem phim ảnh lừa dối người xem những lỗi vật lý cơ bản nào.
+- Trạng thái: Chưa kiểm tra
+- Video gần giống: chưa kiểm tra
+- Ngày đề xuất: 2026-12-26
